@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/readme/logo.png" alt="BLAZE LAUNCHER" width="140">
+<img src="assets/readme/blaze.png
+  " alt="BLAZE LAUNCHER" width="140">
 
 # BLAZE LAUNCHER
 
